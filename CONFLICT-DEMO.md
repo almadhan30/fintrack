@@ -2,4 +2,4 @@
 
 File ini digunakan untuk dokumentasi simulasi merge conflict pada proyek FinTrack.
 
-Status: Perubahan dari komputer lokal.
+Status: Perubahan dari GitHub untuk simulasi konflik.
