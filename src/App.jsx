@@ -3,6 +3,7 @@ import SummaryCard from "./components/SummaryCard";
 import TransactionForm from "./components/TransactionForm";
 import TransactionList from "./components/TransactionList";
 import "./App.css";
+import CategorySummary from "./components/CategorySummary";
 
 function App() {
   const [transactions, setTransactions] = useState(() => {
@@ -74,6 +75,7 @@ function App() {
             color="balance-text"
           />
         </section>
+        <CategorySummary transactions={transactions} />
 
         <section className="content-section">
           <TransactionForm onAddTransaction={handleAddTransaction} />
